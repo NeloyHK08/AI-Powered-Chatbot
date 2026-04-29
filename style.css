@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-image: linear-gradient(90.2deg, rgba(1,47,95,1) -0.4%, rgba(56,141,217,1) 106.1%);
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.chatbot-container {
+    width: 400px;
+    height: 600px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+header {
+    background: rgba(0,0,0,0.1);
+    color: #fff;
+    padding: 15px;
+    text-align: center;
+    text-shadow: 0 0 5px rgba(0,0,0,0.5);
+}
+
+.Chat-box {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+    background: transparent;
+}
+
+.message {
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 10px;
+    max-width: 80%;
+    line-height: 1.4;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.chat-image {
+    display: block;
+    width: 100%;
+    max-width: 250px;
+    border-radius: 10px;
+}
+
+.message.image-message {
+    padding: 8px;
+}
+
+.user-message.image-message {
+    background: rgba(0,120,255,0.8);
+}
+
+.bot-message.image-message {
+    background: rgba(255, 255, 255, 0.9);
+}
+
+.user-message {
+    background: rgba(0,120,255,0.8);
+    color: #fff;
+    margin-left: auto;
+    align-self: flex-end;
+}
+
+.bot-message {
+    background: rgba(255, 255, 255, 0.8);
+    color: #333;
+    align-self: flex-start;
+}
+
+.input-area {
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    background: rgba(0,0,0,0.1);
+    align-items: center;
+}
+
+.file-upload {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 14px;
+    background: rgba(255, 255, 255, 0.9);
+    color: #333;
+    border-radius: 8px;
+    cursor: pointer;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    font-size: 0.95rem;
+}
+
+.file-upload input {
+    display: none;
+}
+
+#user-input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 8px;
+    outline: none;
+}
+
+#Send-btn {
+    padding: 10px 15px;
+    margin-left: 10px;
+    background: rgba(0,120,255,0.8);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+#Send-btn:hover {
+    background: rgba(0,120,255,1);
+}
